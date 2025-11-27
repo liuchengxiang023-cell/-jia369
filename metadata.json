@@ -1,0 +1,5 @@
+{
+  "name": "Copy of VideoViral - AI Script Generator",
+  "description": "Upload a video to analyze its content and automatically generate bilingual (Chinese/English) viral scripts for TikTok, Douyin, and Shorts using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
